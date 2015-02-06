@@ -13,13 +13,4 @@ This ACM.vim is a vim-plugin for ACMer and NOIer with C or C++ language.
     - auto-pairs [auto-pairs]()
     - colortheme [solarise]()
 
-Install
----
-
-###Linux
-
-###Windows
-
-
-Setting
----
+**Sorry, not complete yet**
