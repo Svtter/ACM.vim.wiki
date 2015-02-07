@@ -1,6 +1,8 @@
 Welcome to the ACM.vim wiki!
 
-This ACM.vim is a vim-plugin for ACMer and NOIer with C or C++ language.
+This ACM.vim is a vim-plugin for ACMer and NOIer with C or C++ language and more.d
+
+To make Vim an ACM IDE.
 
 1. This plug-in aimed to to achieve one key to do these:
     - check input and output file.
