@@ -13,4 +13,4 @@ This ACM.vim is a vim-plugin for ACMer and NOIer with C or C++ language.
     - auto-pairs [auto-pairs]()
     - colortheme [solarise]()
 
-3. You could see more feature in [Task](/Task)
+3. You could see more feature in [Task](./Task)
